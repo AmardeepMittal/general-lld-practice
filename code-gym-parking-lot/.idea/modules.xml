@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/code-gym-parking-lot.iml" filepath="$PROJECT_DIR$/code-gym-parking-lot.iml" />
+      <module fileurl="file://$PROJECT_DIR$/gym-design-hit-counter.iml" filepath="$PROJECT_DIR$/gym-design-hit-counter.iml" />
+      <module fileurl="file://$PROJECT_DIR$/src/gym-food-ordering-system/gym-food-ordering-system.iml" filepath="$PROJECT_DIR$/src/gym-food-ordering-system/gym-food-ordering-system.iml" />
+    </modules>
+  </component>
+</project>
